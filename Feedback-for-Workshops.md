@@ -1,0 +1,40 @@
+This is a compilation of feedback about the workshops we run and how they can be improved.
+
+## Katherine (7/29/2014 re Intro to Android 1-day)
+
+I thought the number of students was fine.  Full house, but still a few seats left.  Everything went really well, but here are some small things that would make it even better:
+
+- one of the students mentioned that he would feel better if coffee cups had lids -- this seems an easy request to accommodate, to get lids when picking up the coffee
+- the small font will always be a challenge -- we should mention this in the meetup description or the reminder email, requesting that students with marginal eyesight arrive early so they can secure a seat up front, as it makes such a difference for them
+- instructors / TAs need to arrive earlier -- not sure what time everyone else came, but I came at 9:40am this time and wished I had come at 9am as I had last time -- we were still setting up & troubleshooting during the first 30 mins of the workshop time
+- we should ask student to confirm that they have completed the setup
+    - so far I've been to 2 of these Saturdays, and found that approximately 4 attendees hadn't been able to get through the Hello World demo app; this causes a major drag at the beginning of the workshop
+    - not sure how strict one wants to be, but it's really for their own benefit (this time one student didn't have a working AndroidStudio until 3/4s of the way through the workshop -- plus the wifi is sooo slow with so much activity
+    - possibly asking them to complete this Hello World demo app by the Thursday night before
+    - I've been to other workshop where students had to attend a Friday night 3hr install session before they could come to the Sat workshop, but I think this might be too much for the small pool of instructors / TAs -- maybe an app that generates some kind of code
+
+- the TAs have to ask the students if they're all set up, right away, as soon as they sit down  -- both times I've seen students who have hung around waiting for the workshop to begin, and didn't mention that they had problems until directly asked...like 10mins before the start
+- red / green post-it notes seem to be useful communication tools:
+    - ask everyone to put up red stickies when they need help -- TAs can scan the room looking for them
+    - ask folks to put green stickies when they have completed up to the point the instructor has described (need to ask them to take them down first, so they don't just stay up all the time)
+
+- I felt sharing the ToDo & the Rotten Tomatoes curricula was a good idea -- it helped students keep up with the instructor & catch up if they got behind
+    - What I would do differently: not share the Rotten Tomatoes curriculum until after lunch as some students were already working on it before lunch, which makes it harder in the afternoon to keep all the students together
+
+- in the RottenTomatoes curriculum:
+    - have a few more lines of context -- right now only the code to pasted is displayed, perhaps one line of code immediate above/below could be include, possibly in a lighter greyed-out font
+    - more visual separation of steps and/or visual highlighting the very critical setups -- only one example, getting the API key (this step could be bolded/blocked off)
+
+- Pacing (based on the two times I've seen this workshop):
+    - ToDo app -- the pacing of this section seem to go well -- not sure if this is because the instructors were typing out the code, or if they were filling the time with explanations, but it does go well
+    - RottenTomatoes app -- this curriculum seems to move a bit too quickly (different instructors each time), but not sure why
+        - not sure if, since the students are cutting & pasting large chunks of code, and not running the app immediate after each insertion, they take a while to find the errors when they do run & have problems -- going back & understanding what they've added and then finding the problems
+        - also maybe the instructions can go really quickly since they are pasting the code too
+        - Possible Suggestions:
+            - possibly have talking points around each of the major steps -- that way there is a natural pause in the coding, which gives time for those with problems to catch up & gives information to those who are done with the coding part
+                - while this would be most useful for the live classes, the extra concept explanations would be interesting for those working through these tutorials at their own pace
+
+            - There is definitely a difference between those with 10+ years of professional Java experience & the students or those without any Java experience
+                - perhaps we could email the 2 curricula with those students will less background ahead of time (of course, any of the students could find these curricula on GitHub at anytime), and then they would have the possibility of working through the apps on their own beforehand, so that they could get the chance to listen to the instructors' explanations the day of, and ask questions & listen to the questions of the more experienced programmers in the room
+
+            - Or maybe we could share the curriculum with everyone, letting them know that this is what we'll be working on in the workshop, so they are free to delve in now or just the day of (just to keep anyone from expecting that we'll be doing something else on the day of)
