@@ -1,6 +1,6 @@
 This is a compilation of feedback about the workshops we run and how they can be improved.
 
-## Katherine (7/29/2014 re Intro to Android 1-day)
+## Katherine Moloney (7/29/2014 re Intro to Android 1-day)
 
 I thought the number of students was fine.  Full house, but still a few seats left.  Everything went really well, but here are some small things that would make it even better:
 
@@ -38,3 +38,13 @@ I thought the number of students was fine.  Full house, but still a few seats l
                 - perhaps we could email the 2 curricula with those students will less background ahead of time (of course, any of the students could find these curricula on GitHub at anytime), and then they would have the possibility of working through the apps on their own beforehand, so that they could get the chance to listen to the instructors' explanations the day of, and ask questions & listen to the questions of the more experienced programmers in the room
 
             - Or maybe we could share the curriculum with everyone, letting them know that this is what we'll be working on in the workshop, so they are free to delve in now or just the day of (just to keep anyone from expecting that we'll be doing something else on the day of)
+
+## Mark Cramer (8/14/2014 re Evening Session)
+
+1. I don't think you can blame setup issues on just not following the guide. Some/many setup issues are only discovered once you start coding. For example, one person didn't have the JDK installed which he only discovered when he tried to run the app. Another didn't have the proper SDK installed. Another couldn't get the emulator to work so he tried his device but didn't have the right driver installed. I'm not sure there's an easy way around these issues.
+2. All of the intro stuff about why Android is important could probably be cut to a single slide.
+3. It'd be helpful for TAs to have run through the presentation and app prior to the session. Being more familiar with the project would have been helpful. It's up now, so that shouldn't be a problem.
+4. The activity lifecycle is very cool, but I don't think it's necessary to understand for the app and perhaps just adds confusion. I'd recommend dropping it.
+5. The drag/drop UI tool can be really clunky. People were having difficulty getting the pieces to fall into place correctly. It might be helpful to use the XML a bit.
+6. It'd be nice if the one could copy/paste the code on the slides so that people who fall behind could more easily catch up.
+7. In general, I think the slides could use some help for clarity. I'd be happy to make modifications. I work with PowerPoint if that's OK.
