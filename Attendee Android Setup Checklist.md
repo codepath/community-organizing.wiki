@@ -28,5 +28,4 @@ This is a checklist to verify you are properly prepared for the event:
 This is a guide documenting common attendee issues during the events as well as their solutions:
 
  * Error message in graphical layout `Exception raised during rendering: java.lang.System.arraycopy`
-   - Stop using Android 4.4W to render the layout, you want to use 'android-L' or API 19
-   - Workaround can be [found here](http://stackoverflow.com/questions/24451490/exception-raised-during-rendering-java-lang-system-arraycopy)
+   - Workaround can be [found here](http://stackoverflow.com/questions/24451490/exception-raised-during-rendering-java-lang-system-arraycopy). Use 'android-L' or API 19 for project.
