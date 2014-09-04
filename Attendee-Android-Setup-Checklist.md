@@ -22,3 +22,11 @@ This is a checklist to verify you are properly prepared for the event:
  * [ ] Do you have a virtual device booted up?
    - Open the `Android Virtual Device Manager` and select the device and click `Start => Launch`
    - Verify the device shows the home screen (this may require unlocking the device)
+
+## Common Issues and Solutions
+
+This is a guide documenting common attendee issues during the events as well as their solutions:
+
+ * Error message in graphical layout `Exception raised during rendering: java.lang.System.arraycopy`
+   - Stop using Android 4.4W to render the layout, you want to use 'android-L' or API 19
+   - Workaround can be [found here](http://stackoverflow.com/questions/24451490/exception-raised-during-rendering-java-lang-system-arraycopy)
