@@ -1,1 +1,1 @@
-These materials were created by [CodePath](http://codepath.com) but are freely useable by anyone interested in running mobile events.
+These materials were created by [CodePath](http://codepath.com) and our alumni but are freely useable by anyone interested in running mobile events.
