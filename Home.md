@@ -6,7 +6,12 @@ Welcome to the community-organizing wiki!
  * [Android Organizers Google Group](https://groups.google.com/forum/#!forum/learning-android-development-organizers)
  * [[Meta Organizer Notes]]
 
-## Curriculums
+## Event Guides
+
+ * [[Attendee Android Setup Checklist]] - Verify you are setup properly for the event
+ * [[Common Android Attendee Issues]] - Solutions to common issues
+
+## Curriculum Guides
 
 * [2-hour Android Evening Session](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
 * [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
