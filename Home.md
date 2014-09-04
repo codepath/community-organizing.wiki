@@ -1,7 +1,7 @@
 <img src="http://i.imgur.com/h0mfyoo.png" width="300" alt="CodePath" />
 
 Welcome to the CodePath Meetup Community Organizing wiki!
-
+ 
  * [Meetup Event Planning Guide](https://docs.google.com/a/thecodepath.com/document/d/1G6pES4kA8Hy7568FNEsPg6VgO7iSCozGk8CEMNuKYIo/edit) - Overview of how to plan and execute events
  * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103) - Volunteers register to help at upcoming events 
  * [Android Organizers Google Group](https://groups.google.com/forum/#!forum/learning-android-development-organizers) - Organizer google group for discussions
@@ -14,5 +14,6 @@ Welcome to the CodePath Meetup Community Organizing wiki!
 
 ## Curriculum Guides
 
+* [Android Getting Started Content](http://guides.codepath.com/android#getting-started)
 * [2-hour Android Evening Session](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
 * [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
