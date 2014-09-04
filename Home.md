@@ -1,4 +1,6 @@
-Welcome to the community-organizing wiki!
+<img src="http://i.imgur.com/h0mfyoo.png" width="300" alt="CodePath" />
+
+Welcome to the CodePath Meetup Community Organizing wiki!
 
  * [Meetup Event Planning Guide](https://docs.google.com/a/thecodepath.com/document/d/1G6pES4kA8Hy7568FNEsPg6VgO7iSCozGk8CEMNuKYIo/edit) - Overview of how to plan and execute events
  * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103) - Volunteers register to help at upcoming events 
