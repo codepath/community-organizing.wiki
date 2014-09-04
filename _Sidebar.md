@@ -4,3 +4,10 @@
 * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103)
 * [Android Organizers Google Group](https://groups.google.com/forum/#!forum/learning-android-development-organizers)
 * [Android Getting Started Content](http://guides.codepath.com/android#getting-started)
+
+## Event Formats
+
+Specific format guides:
+
+* [2-hour Android Evening Session](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
+* [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
