@@ -1,0 +1,22 @@
+## Setup Android
+
+There are setup guides for both Eclipse and Android Studio. Please make sure to **setup the IDE specified in the particular meetup event**. Guides for both are below:
+
+ * [Android Studio Setup](https://docs.google.com/a/thecodepath.com/presentation/d/1iD0sMc-qIG80yZ1AQfDU5nxSAl3Xe4nx-2W_g9yzMSM/edit)
+ * [Eclipse Setup](https://docs.google.com/presentation/d/1JOICG5Ow6QgMBrUKChenvSSxjylCpeQKvfvpPbJMx3M/edit)
+
+Please make sure to **follow all the slides** step-by-step and email or post on meetup if there are any issues.
+
+## Verification Checklist
+
+This is a checklist to verify you are properly prepared for the event:
+
+ * [ ] Do you have the latest version of the Android IDE that will be used? (Android Studio)
+   - Ensure to check for updates within the IDE and get updated to latest version
+ * [ ] Do you have a virtual device (emulator) setup properly?
+   - Access the `Virtual Device Manager` and verify you have a device listed
+   - If not, follow the setup guides linked above
+ * [ ] Do you have the proper SDKs installed for Android?
+   - Access the `Android SDK Manager` and verify you have the SDK Platform installed for API 19 as well as 'android-L'. 
+   - Avoid installing Android 4.4W (for wearable devices) to minimize issues
+ 
