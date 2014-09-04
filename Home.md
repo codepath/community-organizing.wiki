@@ -4,3 +4,8 @@ Welcome to the community-organizing wiki!
  * [Meetup Event Planning Guide](https://docs.google.com/a/thecodepath.com/document/d/1G6pES4kA8Hy7568FNEsPg6VgO7iSCozGk8CEMNuKYIo/edit)
  * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103)
  * [[Meta Organizer Notes]]
+
+## Curriculums
+
+* [2-hour Android Evening Session](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
+* [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
