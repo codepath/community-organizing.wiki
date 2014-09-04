@@ -3,7 +3,7 @@
 There are setup guides for both Eclipse and Android Studio. Please make sure to **setup the IDE specified in the particular meetup event**. Guides for both are below:
 
  * [Android Studio Setup](https://docs.google.com/a/thecodepath.com/presentation/d/1iD0sMc-qIG80yZ1AQfDU5nxSAl3Xe4nx-2W_g9yzMSM/edit)
- * [Eclipse Setup](https://docs.google.com/presentation/d/1JOICG5Ow6QgMBrUKChenvSSxjylCpeQKvfvpPbJMx3M/edit)
+ * [Eclipse ADT Setup](https://docs.google.com/presentation/d/1JOICG5Ow6QgMBrUKChenvSSxjylCpeQKvfvpPbJMx3M/edit)
 
 Please make sure to **follow all the slides** step-by-step and email or post on meetup if there are any issues.
 
