@@ -14,9 +14,11 @@ This is a checklist to verify you are properly prepared for the event:
  * [ ] Do you have the latest version of the Android IDE that will be used? (Android Studio)
    - Ensure to check for updates within the IDE and get updated to latest version
  * [ ] Do you have a virtual device (emulator) setup properly?
-   - Access the `Virtual Device Manager` and verify you have a device listed
+   - Access the `Android Virtual Device Manager` and verify you have a device listed
    - If not, follow the setup guides linked above
  * [ ] Do you have the proper SDKs installed for Android?
    - Access the `Android SDK Manager` and verify you have the SDK Platform installed for API 19 as well as 'android-L'. 
    - Avoid installing Android 4.4W (for wearable devices) to minimize issues
- 
+ * [ ] Do you have a virtual device booted up?
+   - Open the `Android Virtual Device Manager` and select the device and click `Start => Launch`
+   - Verify the device shows the home screen (this may require unlocking the device)
