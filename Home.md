@@ -10,7 +10,7 @@ Welcome to the CodePath Meetup Community Organizing wiki!
 
 ## Curriculum Guides
 
-* [Android Getting Started Content](http://guides.codepath.com/android#getting-started)
+* [Android Getting Started Content](http://guides.codepath.com/android#getting-started) - Content links to all our getting started materials
 * [[Attendee Android Setup Checklist]] - Verify attendees are setup properly for the event
 
 Specific format guides:
