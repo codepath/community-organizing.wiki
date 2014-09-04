@@ -1,1 +1,1 @@
-These materials were created by [CodePath](http://codepath.com) and our alumni but are freely useable by anyone interested in running mobile events.
+These materials were created by [CodePath](http://codepath.com) and the surrounding community for use with our [bay area meetup events](http://www.meetup.com/Learning-Android-Development/) but can be used by anyone interested in running mobile events.
