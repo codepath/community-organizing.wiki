@@ -9,7 +9,6 @@ Welcome to the community-organizing wiki!
 ## Event Guides
 
  * [[Attendee Android Setup Checklist]] - Verify you are setup properly for the event
- * [[Common Android Attendee Issues]] - Solutions to common issues
 
 ## Curriculum Guides
 
