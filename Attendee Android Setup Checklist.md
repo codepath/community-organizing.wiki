@@ -24,6 +24,8 @@ This is a checklist to verify you are properly prepared for the event:
  * [ ] Do you have a virtual device booted up?
    - Open the `Android Virtual Device Manager` and select the device and click `Start => Launch`
    - Verify the device shows the home screen (this may require unlocking the device)
+ * [ ] Can you run the hello world app or an app you generate on the Emulator
+   - Create a new project or import the [hello world app](https://github.com/thecodepath/android_hello_world) and try to run the app on a booted emulator. 
 
 ## Common Issues and Solutions
 
