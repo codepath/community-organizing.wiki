@@ -1,5 +1,7 @@
 ## Setup Android
 
+To participate in the event, you must meet all the setup requirements listed below. We will be separating out students that haven't completed the setup so they can finish before participating in the workshop. You must be able to run an app from your IDE on the emulator successfully to be ready for an event.
+
 There are setup guides for both Eclipse and Android Studio. Please make sure to **setup the IDE specified in the particular meetup event**. Guides for both are below:
 
  * [Android Studio Setup](https://docs.google.com/a/thecodepath.com/presentation/d/1iD0sMc-qIG80yZ1AQfDU5nxSAl3Xe4nx-2W_g9yzMSM/edit)
