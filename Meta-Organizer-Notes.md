@@ -61,3 +61,13 @@ During the hangout, the following topics can be discussed and tips can be given:
    - Usually want to get started around 10:15
  - Mention I will introduce organizer and team to the contact at the venue
    - Verify there is a projector, power strips, access to the building
+
+### Reaching Out to Venues
+
+Template for reaching out to new venues:
+
+> CodePath is an organization that provides accelerated Android and iOS training programs for experience engineers and designers in public bootcamps and on-site at companies including Facebook, Dropbox, Youtube, and Yahoo. We also run open events in the bay area through several of our community groups of which one of them is Learning Android Development where we run evening and weekend sessions for people in the community looking to jump into mobile development. These community events are often organized and run by alumni from our more structured mobile programs.
+
+> We were hoping to run a learning event on [DATE] in the evening from 6:30-9pm. The event introduces attendees to the basics of Android app development by having them build a basic todo app step-by-step alongside a presenter. Event would be relatively small with ~20 participants and 3-4 volunteers leading the session. We'd need tables and chairs for 25 and a projector where we can display a presentation and lead the live session.
+
+> Would it be possible for us to run our upcoming [DATE] event at your offices? Let me know if you have any questions and thanks for your time,
