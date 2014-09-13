@@ -6,8 +6,10 @@ Yesterday was my first time TA-ing. It was a good experience overall! Many follo
 
 From what I noticed, the kinds of questions asked could be divided broadly into three categories:
 
-1.They were lagging behind by a slide or two and needed help catching up to where the instructor was. They had missed seeing the name of text field and since they didn't have the slides with them, they were finding it hard to keep up. Once we did send them the slides, they were back on track - so it was easily solved. It would help to point everyone to the slides at the start of the class so that they can follow along.
+1. They were lagging behind by a slide or two and needed help catching up to where the instructor was. They had missed seeing the name of text field and since they didn't have the slides with them, they were finding it hard to keep up. Once we did send them the slides, they were back on track - so it was easily solved. It would help to point everyone to the slides at the start of the class so that they can follow along.
+
 2. Environment setup questions - For example, one participant hadn't used the android sdk manager to download the latest updates and had some unresolved dependencies - and he was trying to fix this at the tail end of the session and thus couldn't keep up with the slides. This person was using Eclipse on Windows.
+
 3. And finally, "Where is?" questions.. Where is gradle sync, ListView, appcompatv7.jar, etc.
 
 Looking forward to volunteering in more sessions - although I might stick to the south bay sessions to avoid the commute.
