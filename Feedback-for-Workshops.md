@@ -1,5 +1,16 @@
 This is a compilation of feedback about the workshops we run and how they can be improved.
 
+## Afik (9/13/2014 re Intro to Android Workshop)
+
+Had a blast. My thoughts:
+
+- Microphone really helped and saved our voices from having to yell.
+
+- Venue was spacious and acoustics were great. Projector was low resolution but sufficient.
+
+- Students were quiet and respectful, almost to a fault - they were so low disclosure that it seemed like at times they were afraid to ask questions or interrupt the class, when in fact we tried to encourage this. Better use of post its would have helped here, but TAs were good about catching people falling behind and bringing them up to speed.
+
+- Quarantine worked wonderfully and saved loads of time. Approximately 50% of the class was not Hello-World ready at the scheduled start time and so did not pass the first checkpoint. They went over to the set up area and within twenty minutes were all on the same version of Studio and set up with an sdk running the hello world app. Excellent execution there. Other than this one student who somehow made it out of quarantine with Eclipse (???) and got really behind later in the rotten tomatoes app - the TAs did a smashing great job with getting everyone to the same baseline. We should build and expand on this concept to make it even more successful. We discussed later about making it a mandatory step rather than an opt in - have everyone in quarantine by default, and they can exit if they can show HelloWorld running. That should catch the few stragglers we had who weren't set up and chose not to join the quarantine. Could even have all hands (TAs + instructors) helping out with this initial all inclusive setup phase to make it go even smoother - since we didn't to start the class before everyone was ready anyway.
 ## Medha (9/11/2014 re Intro to Android Evening)
 
 Yesterday was my first time TA-ing. It was a good experience overall! Many followed right along with the instructor and finished the app, and were very thankful for the workshop at the end. 
