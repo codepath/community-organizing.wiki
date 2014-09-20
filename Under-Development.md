@@ -1,13 +1,13 @@
 Curriculum being worked on (link to work):
 
-- Services demo app -- Andrew 
+- Services demo app -- **Andrew**
    - Notifications, IntentService
-- Wearable demo app -- Omar Mohamed  
-- Robotium curriculum -- Warren Applebaum  
-- Gaining exposure by giving talks (curriculum) -- Ari Lacenski
+- Wearable demo app -- **Omar Mohamed**
+- Robotium curriculum -- **Warren Applebaum**
+- Gaining exposure by giving talks (curriculum) -- **Ari Lacenski**
    - Encourage potential speakers
    - Template for building talks
-- Maps, Interactive Animations -- Nidhi  
+- Maps, Interactive Animations -- **Nidhi**  
 - Spanish Translations -- Jose
-- [Android Studio Tips](Android-Studio-Tips), Parse, Bootcamp Tips -- Shine
-- GCM -- Nathan
+- [Android Studio Tips](Android-Studio-Tips), Parse, Bootcamp Tips -- **Shine**
+- GCM -- **Nathan**
