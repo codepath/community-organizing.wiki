@@ -1,4 +1,4 @@
-# Common Issues in Parse
+# Parse Guide to Common Scenarios
 
 ## Begin with proper ACLs
 
@@ -77,3 +77,30 @@ roleACL.setRoleReadAccess("Engineer", true);
 roleACL.setRoleWriteAccess("Engineer", true);
 myObj.setACL(reportACL);
 ```
+
+
+## Local Datastore and Public Read Access
+
+It looks like public read access to data is necessary for local datastore to work. Local datastore returned no results when role-specific read access was setup.
+
+
+## Caching vs. Pinning
+
+Even though it may not be apparent from Parse documentation, [caching](https://parse.com/docs/android_guide#queries-caching) and [pinning](https://parse.com/docs/android_guide#localdatastore-pin) are different concepts. Mixing the two results in an exception like so:
+
+```
+Caused by: java.lang.IllegalStateException: Method not allowed when Pinning is enabled.
+            at com.parse.ParseQuery.checkPinningEnabled(ParseQuery.java:595)
+            at com.parse.ParseQuery.setCachePolicy(ParseQuery.java:610)
+```
+
+With caching, hasCachedResult() determines whether a specific result is in the cache.
+
+But there doesn't seem to be a way to determine if a set of objects has been pinned. 
+
+
+## Providing Complete Offline Support
+
+Let's say you want your app to work completely offline. That is, when it launches for the first time, it checks if there is data in the [local datastore](https://parse.com/docs/android_guide#localdatastore). The app works with the local data if it is available, otherwise it fetches data from the remote store and [pins](https://parse.com/docs/android_guide#localdatastore-pin) it locally. When creating new data, the app pins it to the local datastore as well as persists it remotely (based on network availability). To refresh the local cache, the app provides a pull-to-refresh or some similar mechanism.
+
+**Note**: The default Parse functionality removes the locally pinned data after [syncing local changes](https://parse.com/docs/android_guide#localdatastore-saving). 
