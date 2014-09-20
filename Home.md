@@ -19,6 +19,8 @@ Specific format guides:
 * [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
   * [1-day Workshop Messaging Guide](https://docs.google.com/a/thecodepath.com/document/d/1TVhXvcAK21jeDBG32ZwVevtJrwos75awTBj5vU10IHs/edit)
 
-Draft curriculums for review:
+## Curriculum Under Development
 
-(Post your curriculums here)
+Check out this [Under Development](Under-Development) section for a review of curriculum being worked on. Ready for review:
+
+ * ...
