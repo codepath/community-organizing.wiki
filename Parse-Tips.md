@@ -48,7 +48,9 @@ userQuery.findInBackground(new FindCallback<ParseUser>() {
       }
    }
 });
+```
 
+```java
 // Set ACLs on the data based on the role.
 final ParseQuery<ParseObject> query = ...
 final ParseACL roleACL = new ParseACL();
@@ -64,3 +66,14 @@ query.findInBackground(new FindCallback<ParseObject>() {
          myObj.setACL(roleACL);
          myObj.saveInBackground(...) { }
 });
+```
+
+For every new object accessible by this role, be sure to set the ACL too.
+
+```java
+final ParseACL roleACL = new ParseACL();
+roleACL.setPublicReadAccess(true);
+roleACL.setRoleReadAccess("Engineer", true);
+roleACL.setRoleWriteAccess("Engineer", true);
+myObj.setACL(reportACL);
+```
