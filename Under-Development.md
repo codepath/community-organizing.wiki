@@ -1,7 +1,3 @@
-Draft curriculums for review:
-
-(Post your curriculums here)
-
 Curriculum being worked on:
 
 - Services demo app -- Andrew 
