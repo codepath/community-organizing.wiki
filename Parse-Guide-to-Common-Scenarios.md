@@ -104,3 +104,67 @@ But there doesn't seem to be a way to determine if a set of objects has been pin
 Let's say you want your app to work completely offline. That is, when it launches for the first time, it checks if there is data in the [local datastore](https://parse.com/docs/android_guide#localdatastore). The app works with the local data if it is available, otherwise it fetches data from the remote store and [pins](https://parse.com/docs/android_guide#localdatastore-pin) it locally. When creating new data, the app pins it to the local datastore as well as persists it remotely (based on network availability). To refresh the local cache, the app provides a pull-to-refresh or some similar mechanism.
 
 **Note**: The default Parse functionality removes the locally pinned data after [syncing local changes](https://parse.com/docs/android_guide#localdatastore-saving). 
+
+### Fetching Data 
+
+```java
+
+// Fetch from local. If not found, fetch from remote
+progressBarVisible();
+query.fromPin(pinName);
+query.findInBackground(...) {
+   // inside success callback
+   if (no results found) {
+      fetchRemoteData();
+   } else {
+      // add data to adapter
+      progressBarInvisible();
+   }
+});
+
+
+// Fetch from remote and replace local pin
+fetchRemoteData() {
+
+   newQuery.findInBackground(...) {
+      // inside success callback
+      // add data to adapter
+      progressBarInvisible();
+      unpinAndRepin(data);
+   });
+}
+
+// Unpin old data and pin new data to local datastore
+unpinAndRepin(data) {
+
+   ParseObject.unpinAllInBackground(pinName, data, new DeleteCallback() { ... });
+   // Add the latest results for this query to the cache.
+   ParseObject.pinAllInBackground(pinName, data);
+}
+```
+
+### Persisting Data
+
+```java
+
+// First pin locally
+onSubmit(data) {
+   progressBarVisible();
+   pinDataLocally(data);
+}
+
+// After local pinning is successful, try to persist remotely.
+pinDataLocally(data) {
+
+   setProperACL();
+   data.pinInBackground(data, new SaveCallback() {
+      // inside success callback
+      persistDataRemotely();
+      progressBarInvisible();
+   }
+}
+
+persistDataRemotely(data) {
+   data.saveEventually(...) { ... }
+}
+```
