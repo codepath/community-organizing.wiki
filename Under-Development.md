@@ -1,4 +1,4 @@
-Curriculum being worked on:
+Curriculum being worked on (link to work):
 
 - Services demo app -- Andrew 
    - Notifications, IntentService
