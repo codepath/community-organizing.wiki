@@ -18,3 +18,7 @@ Specific format guides:
 * [2-hour Android Evening Session](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
 * [1-day Android Weekend Workshop](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA)
   * [1-day Workshop Messaging Guide](https://docs.google.com/a/thecodepath.com/document/d/1TVhXvcAK21jeDBG32ZwVevtJrwos75awTBj5vU10IHs/edit)
+
+Draft curriculums for review:
+
+(Post your curriculums here)
