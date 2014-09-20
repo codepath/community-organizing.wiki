@@ -1,7 +1,7 @@
 Curriculum being worked on (link to work):
 
-- Services demo app -- **Andrew**
-   - Notifications, IntentService
+- [Services demo app](https://github.com/andrewpham/BasicService) -- **Andrew**
+   - Notifications, IntentService, AlarmManager, Retrofit
 - Wearable demo app -- **Omar Mohamed**
 - Robotium curriculum -- **Warren Applebaum**
 - Gaining exposure by giving talks (curriculum) -- **Ari Lacenski**
