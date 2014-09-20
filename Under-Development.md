@@ -9,5 +9,5 @@ Curriculum being worked on (link to work):
    - Template for building talks
 - Maps, Interactive Animations -- **Nidhi**  
 - Spanish Translations -- **Jose**
-- [Android Studio Tips](Android-Studio-Tips), Parse, Bootcamp Tips -- **Shine**
+- [Android Studio Tips](Android-Studio-Tips), [Parse Gotchas](Parse-Tips), Bootcamp Tips -- **Shine**
 - GCM -- **Nathan**
