@@ -14,14 +14,16 @@ Review related threads [here](https://parse.com/questions/comparseparseexception
 
 ### Solution
 
-1. Define a new role with desired read and write access.
-2. Add users to this role. Note that these are one-time calls.
+As a one-time operation, fix your ACLs.
 
 ```java
+
+// Define a new role with desired read and write access.
 final ParseACL roleACL = new ParseACL();
 roleACL.setPublicReadAccess(true);
 final ParseRole role = new ParseRole("Engineer", roleACL);
  
+// Add users to this role.
 final ParseQuery<ParseUser> userQuery = ParseUser.getQuery();
 userQuery.findInBackground(new FindCallback<ParseUser>() {
    @Override
@@ -46,4 +48,19 @@ userQuery.findInBackground(new FindCallback<ParseUser>() {
       }
    }
 });
-```
+
+// Set ACLs on the data based on the role.
+final ParseQuery<ParseObject> query = ...
+final ParseACL roleACL = new ParseACL();
+roleACL.setPublicReadAccess(true);
+roleACL.setRoleReadAccess("Engineer", true);
+roleACL.setRoleWriteAccess("Engineer", true);
+query.findInBackground(new FindCallback<ParseObject>() {
+
+   @Override
+   public void done(List<ParseObject> parseObjects, ParseException e) {
+      for (ParseObject obj : parseObjects) {
+         final MyObj myObj = (MyObj) obj;
+         myObj.setACL(roleACL);
+         myObj.saveInBackground(...) { }
+});
