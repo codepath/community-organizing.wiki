@@ -7,13 +7,7 @@ Curriculum being worked on:
 - Gaining exposure by giving talks (curriculum) -- Ari Lacenski
    - Encourage potential speakers
    - Template for building talks
-- Nidhi 
-  - Maps, Interactive Animations
-- Jose
-  - Spanish Translations
-- Shine
-  - Android Studio Notes
-  - Parse
-  - Bootcamp Tips
-- Nathan
-  - GCM
+- Maps, Interactive Animations -- Nidhi  
+- Spanish Translations -- Jose
+- Android Studio, Parse, Bootcamp Tips -- Shine
+- GCM -- Nathan
