@@ -4,7 +4,7 @@ Curriculum being worked on (link to work):
    - Notifications, IntentService, AlarmManager, Retrofit
 - Wearable demo app -- **Omar Mohamed**
 - Robotium curriculum -- **Warren Applebaum**
-- Gaining exposure by giving talks (curriculum) -- **Ari Lacenski**
+- [Gaining exposure by giving talks](Mobile-Lightning-Talk-Workshop) -- **Ari Lacenski**
    - Encourage potential speakers
    - Template for building talks
 - Maps, Interactive Animations -- **Nidhi**  
