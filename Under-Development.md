@@ -8,6 +8,6 @@ Curriculum being worked on (link to work):
    - Encourage potential speakers
    - Template for building talks
 - Maps, Interactive Animations -- **Nidhi**  
-- Spanish Translations -- Jose
+- Spanish Translations -- **Jose**
 - [Android Studio Tips](Android-Studio-Tips), Parse, Bootcamp Tips -- **Shine**
 - GCM -- **Nathan**
