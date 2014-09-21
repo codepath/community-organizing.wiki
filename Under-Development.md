@@ -15,5 +15,5 @@ Curriculum being worked on (link to work):
 ## Resources
 
  * [Existing CodePath Curriculum](https://docs.google.com/a/thecodepath.com/document/d/19zllkhR35Lce-pJ_1BYXYu4z79dVRp9OL9Lc1zr8Veo/edit)
- * [Proposed Curriculum For Development](https://docs.google.com/a/thecodepath.com/document/d/12s80Bxu61IPpN__pKaZknH76unxNELpgokH7j9QRwOg/edit)
+ * [Proposed Curriculum Topics](https://docs.google.com/a/thecodepath.com/document/d/12s80Bxu61IPpN__pKaZknH76unxNELpgokH7j9QRwOg/edit)
  * [Cliffnotes Topic Requests](https://github.com/thecodepath/android_guides/issues/2)
