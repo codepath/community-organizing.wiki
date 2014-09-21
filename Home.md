@@ -21,6 +21,4 @@ Specific format guides:
 
 ## Curriculum Under Development
 
-Check out this [Under Development](Under-Development) section for a review of curriculum being worked on. Ready for review:
-
- * ...
+Check out this [Under Development](Under-Development) section for a review of curriculum being worked on. 
