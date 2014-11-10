@@ -5,6 +5,7 @@ This is a compilation of feedback about the workshops we run and how they can be
 1. The rotten tomatoes might be a big jump after the Todo App. Also there involves a lot of copy & paste which makes it much harder for the instructor to explain and also difficult for the participants to follow. I think Google image Search might be a better second option. How about having a follow up session with Rotten Tomatoes tutorial?
 
 2. Lot of them showed interest for follow up sessions. I don't understand the feasibility of this idea, but might be good to have like 4 sessions of 2 hr training with increasing level of difficulty and making it a prerequisite to attend the previous sessions. This gives participants opportunity to keep making progress in their android learning.
+
 ## Afik (9/13/2014 re Intro to Android Workshop)
 
 Had a blast. My thoughts:
