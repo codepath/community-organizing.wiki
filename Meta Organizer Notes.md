@@ -61,6 +61,13 @@ During the hangout, the following topics can be discussed and tips can be given:
    - Usually want to get started around 10:15
  - Mention I will introduce organizer and team to the contact at the venue
    - Verify there is a projector, power strips, access to the building
+ - Common Issues
+   - Mention to people that they should avoid side-chatter
+   - Ask right away who has the emulator and IDE setup
+   - Anyone who doesn't have things setup should go with a TA
+   - Post-it notes regarding issues
+   - Mismatched IDE versions
+   - Ideal setup is rows all facing the projector
 
 ### Reaching Out to Venues
 
