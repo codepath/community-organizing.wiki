@@ -12,14 +12,6 @@ Our sessions are learning-focused and as such involve live demos where attendees
 
 If your venue has the required elements, we can bring along the bonus ones as needed to the event.
 
-## Sponsor Overview
-
-A sponsor for our events (can be the venue host or another organization) and would agree to provide the following during an event:
-
- * Food for participants (Pizza and Salad) for 25 people
- * Drinks for participants (Soda, Water)
- * (Optional) Swag from your organizations (stickers, pens)
-
 ## Session Descriptions
 
 There are a few different session formats we run:
@@ -37,6 +29,16 @@ There are a few different session formats we run:
   * **Format:** The session generally involves introductions from the attendees, an overview of mobile architecture, tour of Android Studio, building a simple app via a live walkthrough and then building a second more involved app. Attendees follow along and build the app step-by-step asking questions along the way. 
   * **Audience:** The audience for this is broad but is typically developers / designers or aspiring developers interested in jumping into mobile. The sessions are run by [CodePath bootcamp alumni](http://codepath.com/androidbootcamp) or volunteering mobile developers.
   * **Note:** This is an event we charge $30 to attend in order to pay for breakfast, coffee and lunch which we provide for attendees during the session.
+
+## Sponsor Overview
+
+A sponsor for our events (can be the venue host or another organization) and would agree to provide the following during an event:
+
+ * Food for participants (Pizza and Salad) for 25 people
+ * Drinks for participants (Soda, Water)
+ * (Optional) Swag from your organizations (stickers, pens)
+
+Sponsors will be thanked via online communication and during the session as well as given a chance to introduce themselves. See below for details.
 
 ## Venue Host / Sponsor Details
 
