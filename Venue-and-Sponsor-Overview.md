@@ -12,6 +12,14 @@ Our sessions are learning-focused and as such involve live demos where attendees
 
 If your venue has the required elements, we can bring along the bonus ones as needed to the event.
 
+## Sponsor Overview
+
+A sponsor for our events (can be the venue host or another organization) and would agree to provide the following during an event:
+
+ * Food for participants (Pizza and Salad) for 25 people
+ * Drinks for participants (Soda, Water)
+ * (Optional) Swag from your organizations (stickers, pens)
+
 ## Session Descriptions
 
 There are a few different session formats we run:
