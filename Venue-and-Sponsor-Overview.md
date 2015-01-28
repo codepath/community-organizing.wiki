@@ -1,5 +1,18 @@
 This page is an overview of the events we run focused on providing information for venues or sponsors. We've had 30+ events in the last year across 20+ venues with this meetup. We'd like to continue to expand our venues and events in 2015 with your help.
 
+## Upcoming Event Dates
+
+The following are dates that currently need a venue and/or sponsor:
+
+ * 2/12 - Evening Session
+ * 2/21 - Weekend Session
+ * 3/5 - Evening Session
+ * 3/21 - Weekend Session
+ * 3/26 - Curriculum Development (Organizer Meeting)
+ * 4/9 - Evening Session (Expert Tech Talk)
+
+As we confirm a venue, we will remove the item above.
+
 ## Venue Requirements
 
 Our sessions are learning-focused and as such involve live demos where attendees follow along and actively engage in building mobile apps. In order for a venue to successfully host a session, we are looking for the following elements:
@@ -17,14 +30,14 @@ If your venue has the required elements, we can bring along the bonus ones as ne
 There are a few different session formats we run:
 
 * **2-hour Evening Sessions** ([Example](http://www.meetup.com/Learning-Android-Development/events/204849212/))
-  * **Timing:** These evening sessions are run during the weekdays (Thursday usually)
+  * **Timing:** These evening sessions are run **6:30-9:30** during the weekdays (Thursday usually)
   * **Size:**  15-25 attendees as well as 3 volunteers leading the session 
   * **Format:** The session generally involves introductions from the attendees and then a live walkthrough of how to build mobile apps focused on building a simple app and having attendees follow along in the process and ask questions. 
   * **Audience:** The audience for this is broad but is typically developers / designers or aspiring developers interested in jumping into mobile. The sessions are run by [CodePath bootcamp alumni](http://codepath.com/androidbootcamp) or volunteering mobile developers.
   * **Note:** This is a completely free event and as such we typically need to accept about 50-75 RSVPs to reliably get 20 to actually attend. 
 
 * **6-hour Weekend Workshops** ([Example](http://www.meetup.com/Learning-Android-Development/events/201084622/)) - These 
-  * **Timing:** These 6-hour weekend sessions are run during the weekend (Saturday)
+  * **Timing:** These 6-hour weekend sessions are run **9am-5pm** during the weekend (Saturday)
   * **Size:**  12-24 attendees as well as 3-5 volunteers leading the session 
   * **Format:** The session generally involves introductions from the attendees, an overview of mobile architecture, tour of Android Studio, building a simple app via a live walkthrough and then building a second more involved app. Attendees follow along and build the app step-by-step asking questions along the way. 
   * **Audience:** The audience for this is broad but is typically developers / designers or aspiring developers interested in jumping into mobile. The sessions are run by [CodePath bootcamp alumni](http://codepath.com/androidbootcamp) or volunteering mobile developers.
