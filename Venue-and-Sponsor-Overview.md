@@ -5,7 +5,6 @@ This page is an overview of the events we run focused on providing information f
 The following are dates for Q1 2015 that currently need a venue and/or sponsor:
 
  * **2/21** - Weekend Session
- * **3/5** - Evening Session
  * **3/21** - Weekend Session
  * **3/26** - Curriculum Development (Organizer Meeting)
 
