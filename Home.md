@@ -20,7 +20,7 @@ Welcome to the CodePath Meetup Community Organizing wiki!
   * Hands-on session introducing attendees to basic Android with Todo app
   * Requires: **1 Organizer**, **1 Instructor** and **1-3 TAs to run** for 15-25 attendees
   
-* 1-day 6-hour weekend workshop  ([Detailed Schedule](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA))
+* 1-day Weekend Workshop  ([Detailed Schedule](https://docs.google.com/a/thecodepath.com/document/d/112jizqMwBIpHyMyUmmKqBcfsm47oYfzOxusuvjBVljA))
   * Weekend workshop that introduces attendees to Android development with Todo app and RottenTomatoes
   * Requires: **1 Organizer**, **2 Instructors** and **2-3 TAs to run** for 15-25 attendees
   * [1-day Workshop Messaging Guide](https://docs.google.com/a/thecodepath.com/document/d/1TVhXvcAK21jeDBG32ZwVevtJrwos75awTBj5vU10IHs/edit)
