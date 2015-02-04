@@ -17,7 +17,7 @@ Welcome to the CodePath Meetup Community Organizing wiki!
 Specific event formats:
 
 * 2-hour Evening Session
-  * Evening hands-on session introducing attendees to basic Android with Todo app
+  * Hands-on session introducing attendees to basic Android with Todo app
   * Requires: **1 Organizer**, **1 Instructor** and **1-3 TAs to run** for 15-25 attendees
   * [2-hour Intro Schedule](https://docs.google.com/a/thecodepath.com/document/d/1VHMEwfVKeeq-sKyLK9h2TTQyx-w2YLiNxVld9XuIq9Q/edit)
   
