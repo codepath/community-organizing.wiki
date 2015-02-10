@@ -1,7 +1,7 @@
 ## Quick Links
 
 * [Home](https://github.com/thecodepath/community-organizing/wiki)
-* [[Venue Guide|Venue-and-Sponsor-Overview]]
+* [[Venue and Sponsors Guide|Venue-and-Sponsor-Overview]]
 * [Meetup Event Planning Guide](https://docs.google.com/a/thecodepath.com/document/d/1G6pES4kA8Hy7568FNEsPg6VgO7iSCozGk8CEMNuKYIo/edit)
 * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103)
 * [Android Organizers Google Group](https://groups.google.com/forum/#!forum/learning-android-development-organizers)
