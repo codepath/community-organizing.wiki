@@ -31,7 +31,7 @@ There are a few different session formats we run:
   * **Audience:** The audience for this is broad but is typically developers / designers or aspiring developers interested in jumping into mobile. The sessions are run by [CodePath bootcamp alumni](http://codepath.com/androidbootcamp) or volunteering mobile developers.
   * **Note:** This is a completely free event and as such we typically need to accept about 50-75 RSVPs to reliably get 20 to actually attend. 
 
-* **6-hour Weekend Workshops** ([Example](http://www.meetup.com/Learning-Android-Development/events/201084622/)) - These 
+* **6-hour Weekend Workshops** ([Example](http://www.meetup.com/Learning-Android-Development/events/201084622/))
   * **Timing:** These 6-hour weekend sessions are run **9am-5pm** during the weekend (Saturday)
   * **Size:**  12-24 attendees as well as 3-5 volunteers leading the session 
   * **Format:** The session generally involves introductions from the attendees, an overview of mobile architecture, tour of Android Studio, building a simple app via a live walkthrough and then building a second more involved app. Attendees follow along and build the app step-by-step asking questions along the way. 
