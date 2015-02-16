@@ -6,7 +6,7 @@ Welcome to the CodePath Meetup Community Organizing wiki!
  * [Upcoming Events Spreadsheet](https://docs.google.com/a/thecodepath.com/spreadsheets/d/1AHkcGmlhOmqL0yz1g9c7Pmi4uFhFj-vLqsngYRk923E/edit#gid=1365436103) - Register to help at upcoming events 
  * [Android Organizers Google Group](https://groups.google.com/forum/#!forum/learning-android-development-organizers) - Organizer google group for discussions
  * [[Venue and Sponsors Guide|Venue-and-Sponsor-Overview]] - Details for the venues or sponsors
- * [Quick Reference of Events] https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=2)- Reference guide of events and their venues
+ * [Quick Reference of Events] (https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=2)- Reference guide of events and their venues
  * [[Meta Organizer Notes]] - Meta notes about how to organize volunteers
  * [[Feedback for Workshops]] - Recording of feedback to improve sessions
  * [Workshop Venues](https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=0) - List of venues for workshops in San Francisco
