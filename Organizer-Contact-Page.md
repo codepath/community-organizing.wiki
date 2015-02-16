@@ -10,3 +10,4 @@
 | Donna Brown         | donna.brown05@gmail.com    |                |
 | Sissy Cheng         | hugo.hanoi@gmail.com       |                |
 | Hugo Nguyen         | hugh.hn@gmail.com          |                |
+|Jose Montes de Oca   |jfmontesdeoca11@gmail.com   |                |
