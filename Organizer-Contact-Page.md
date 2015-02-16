@@ -11,3 +11,4 @@
 | Sissy Cheng         | hugo.hanoi@gmail.com       |                |
 | Hugo Nguyen         | hugh.hn@gmail.com          |                |
 |Jose Montes de Oca   | jfmontesdeoca11@gmail.com  | 415-234-0774   |
+|Michael Huff         | koalahamlet@gmail.com      | 206-747-3245   |
