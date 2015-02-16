@@ -1,4 +1,3 @@
-## Organizer Contact Page
 
 | Name                | Email                      | Phone number   | 
 | --------------------|:-------------------------- | :--------------|
