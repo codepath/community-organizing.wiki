@@ -1,0 +1,13 @@
+## Organizer Contact Page
+
+| Name                | Email                      | Phone number   | 
+| --------------------|:-------------------------- | :--------------|
+| Nidhi Shaw          | nidhi@thecodepath.com      |                | 
+| Marta Smith         | smith.marta@gmail.com      | 614-596-5319   |
+| Kevin Leong         | kgleong@gmail.com          | 808-285-3662   | 
+| Afik Cohen          | aphexsa@gmail.com          |                |
+| Warren Applebaum    | wapples@gmail.com          |                |
+| My Ho               | mydiemho@gmail.com         |                |
+| Donna Brown         | donna.brown05@gmail.com    |                |
+| Sissy Cheng         | hugo.hanoi@gmail.com       |                |
+| Hugo Nguyen         |                            |                |
