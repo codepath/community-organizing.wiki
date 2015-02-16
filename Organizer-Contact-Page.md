@@ -9,4 +9,4 @@
 | My Ho               | mydiemho@gmail.com         |                |
 | Donna Brown         | donna.brown05@gmail.com    |                |
 | Sissy Cheng         | hugo.hanoi@gmail.com       |                |
-| Hugo Nguyen         |                            |                |
+| Hugo Nguyen         | hugh.hn@gmail.com          |                |
