@@ -9,7 +9,7 @@ Welcome to the CodePath Meetup Community Organizing wiki!
  * [Quick Reference of Events] https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=2)- Reference guide of events and their venues
  * [[Meta Organizer Notes]] - Meta notes about how to organize volunteers
  * [[Feedback for Workshops]] - Recording of feedback to improve sessions
- * [Workshop Venues] (https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=0) - List of venues for workshops in San Francisco
+ * [Workshop Venues](https://docs.google.com/spreadsheet/ccc?key=0Aqn9tQV5AJ5odHZCZmJrZkdHNHh2TUExa2RuVkRpR3c&usp=sharing_eid#gid=0) - List of venues for workshops in San Francisco
 
 ## Curriculum Guides
 
