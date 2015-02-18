@@ -2,11 +2,7 @@ This page is an overview of the events we run focused on providing information f
 
 ## Upcoming Event Dates
 
-The following are dates for Q1 2015 that currently need a venue and/or sponsor:
-
- * **3/26** - Curriculum Development (Organizer Meeting) Evening Session
-
-As we confirm a venue, we will remove the item above.
+All of our Q1 2015 dates that have a venues. We will be posting Q2 event dates in March.
 
 ## Venue Requirements
 
